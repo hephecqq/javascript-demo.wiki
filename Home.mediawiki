@@ -1,0 +1,16 @@
+<!--页面悬浮导航-->
+<script type="text/javascript">
+	window.onload=function(){
+		//获取待定位的元素
+		var suspendNavigator=document.getElementById("suspendNavigator");
+		window.onscroll=function(){
+			//将元素top定位
+			suspendNavigator.style.top=(document.documentElement.top)||(document.body.top)+"px";
+		}
+	};
+</script>
+<!--
+	1.在页面增加一个导航
+	2.为页面中的导航绑定onscroll事件
+	3.javascript代码触发onscroll事件,调整导航的top值,让top值等于滚动值
+-->
